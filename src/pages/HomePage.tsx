@@ -240,7 +240,7 @@ const HomePage: React.FC = () => {
                 <div className="absolute -inset-4 bg-primary/5 rounded-[2rem] blur-2xl group-hover:bg-primary/10 transition-colors duration-500"></div>
                 <div className="relative aspect-[4/5] w-full max-w-md rounded-[2rem] overflow-hidden border-8 border-white healing-shadow">
                   <img 
-                    src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=1200&fit=crop"
+                    src="./images/hero-cat-dog.jpg"
                     alt="可爱的宠物"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                   />
